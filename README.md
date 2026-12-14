@@ -1,5 +1,9 @@
 # 头控鼠标
 
+[下载 macOS 版](https://github.com/cloudinnng/GazeMouseController/releases/tag/v0.1.0-macos) · [Windows 版下载、使用与构建](Windows/README.md)
+
+下文介绍 macOS 版。两版使用不同的人脸关键点，需要分别校准。
+
 转头把指针移到大致位置，再用触控板或鼠标精确定位、点击、滚动和拖动。程序根据鼻梁相对眼部和下颌轮廓的位置估计朝向。视频只在本机实时处理，不保存、不上传。
 
 ## 校准和使用
